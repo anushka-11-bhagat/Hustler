@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hustler</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
+  <link href="design.css" rel="stylesheet" />
+ </head>
+ <body>
+  <nav class="navbar navbar-expand-lg fixed-top hnav">
+   <div class="container-fluid px-4">
+    <a class="navbar-brand logo" href="#home"> HUSTLER</a>
+    <button id="button1" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+     <ul class="navbar-nav mx-auto gap-lg-5">
+      <li class="nav-item"><a class="nav-link" href="#home">HOME</a></li>
+      <li class="nav-item"><a class="nav-link" href="#explore">EXPLORE</a></li>
+      <li class="nav-item"><a class="nav-link" href="#freelance">FREELANCE</a></li>
+      <li class="nav-item"><a class="nav-link" href="#explore">HIRE</a></li>
+      <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
+     </ul>
+     <a id="button2" class="btn pill-dark" href="#login">login/sign up</a>
+    </div>
+   </div>
+  </nav>
+  <section id="home" class="wavy wv">
+   <div class="container pt-5">
+    <div class="row align-items-center pt-5">
+     <div class="col-lg-8">
+      <h1 class="fw-black">
+       How do you want to hustle today
+       <span class="yellow">?</span>
+      </h1>
+      <p class="yellow tagline">Choose your path and unlock opportunities across India</p>
+     </div>
+     <div class="col-lg-4 text-center"><div class="hero-art"></div></div>
+    </div>
+    <div class="row g-4 justify-content-center mt-4">
+     <div class="col-md-6">
+      <div id="boxh1" class="tile dark">
+       <span class="chip chip-dark">for freelancers</span>
+       <h3>Freelancing</h3>
+       <p class="soft">Find projects that match your skills.</p>
+       <ul class="ticks">
+        <li>Expand your client base</li>
+        <li>Get paid for what you deliver</li>
+        <li>Find work in multiple domains</li>
+       </ul>
+       <a id="button3" href="#freelance" class="btn pill-ghost">Continue as a freelancer &rarr;</a>
+      </div>
+     </div>
+     <div class="col-md-6">
+      <div id="boxh2" class="tile light">
+       <span class="chip chip-light">for hirers</span>
+       <h3>Hiring</h3>
+       <p class="muted">Find the right skills for your job.</p>
+       <ul class="ticks">
+        <li>Find a worker in minutes</li>
+        <li>Review talents</li>
+        <li>Message clients directly</li>
+       </ul>
+       <a id="button4" href="#explore" class="btn pill-light">Continue as a hirer &rarr;</a>
+      </div>
+     </div>
+    </div>
+    <div class="row g-3 justify-content-center mt-4">
+     <div class="col-auto"><span class="stat s1">10,000+ freelancers</span></div>
+     <div class="col-auto"><span class="stat s2">2,500+ active hirers</span></div>
+     <div class="col-auto"><span class="stat s3">4.2/5 average rating</span></div>
+    </div>
+    <div class="row justify-content-center mt-5 pb-5">
+     <div class="col-lg-9">
+      <div id="boxh3" class="videobox">
+       <video controls playsinline preload="metadata"><source src="video.mp4" type="video/mp4" /></video>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section id="explore" class="explore wv">
+   <div class="exhead">
+    <h2>Find the perfect freelance service</h2>
+    <div class="searchbar">
+     <input placeholder="Search" />
+     <button id="button41" class="search-btn">SEARCH</button>
+    </div>
+   </div>
+   <ul class="nav pills justify-content-center">
+    <li><button id="button34" class="pillbtn active" data-bs-toggle="pill" data-bs-target="#explore-0">Web Dev</button></li>
+    <li><button id="button35" class="pillbtn" data-bs-toggle="pill" data-bs-target="#explore-1">Graphic Design</button></li>
+    <li><button id="button36" class="pillbtn" data-bs-toggle="pill" data-bs-target="#explore-2">Video Editing</button></li>
+    <li><button id="button37" class="pillbtn" data-bs-toggle="pill" data-bs-target="#explore-3">Tax & CA</button></li>
+    <li><button id="button38" class="pillbtn" data-bs-toggle="pill" data-bs-target="#explore-4">Content Writing</button></li>
+    <li><button id="button39" class="pillbtn" data-bs-toggle="pill" data-bs-target="#explore-5">AI Services</button></li>
+    <li><button id="button40" class="pillbtn" data-bs-toggle="pill" data-bs-target="#explore-6">Digital Marketing</button></li>
+   </ul>
+   <div class="container-fluid px-lg-5 py-5">
+    <div class="tab-content">
+     <div class="tab-pane fade show active" id="explore-0">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe1" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Premium web page and app development</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe2" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Designing a portfolio page for your work</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(88 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;899</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe3" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Website for businesses</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(7 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,299</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe4" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Developing websites for food delivery</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,999</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe5" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Develop a website for yourself now!</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(100 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe6" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Website development for B2B apps</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.6 <span class="faint">(69 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe7" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Develop a personal portfolio</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(57 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe8" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Web page and app development</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.5 <span class="faint">(133 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="explore-1">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe9" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Modern logo for your startup</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe10" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Brand identity and style guide</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(88 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;899</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe11" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Social media post designs</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(7 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,299</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe12" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Packaging and label design</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,999</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe13" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Minimal business card set</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(100 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe14" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Poster and flyer design</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.6 <span class="faint">(69 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe15" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Custom illustrations</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(57 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe16" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">App UI kit in Figma</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.5 <span class="faint">(133 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="explore-2">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe17" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Professional YouTube video editing</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe18" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Reels and shorts editor</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(88 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;899</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe19" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Wedding highlight film</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(7 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,299</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe20" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Product ad video edit</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,999</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe21" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Podcast to video clips</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(100 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe22" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Color grading for films</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.6 <span class="faint">(69 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe23" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Motion graphics intro</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(57 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe24" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Corporate explainer video</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.5 <span class="faint">(133 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="explore-3">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe25" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">GST filing made simple</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe26" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Income tax return filing</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(88 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;899</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe27" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Company registration support</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(7 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,299</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe28" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Monthly bookkeeping</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,999</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe29" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Tax planning for freelancers</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(100 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe30" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Audit support for startups</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.6 <span class="faint">(69 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe31" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">TDS return filing</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(57 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe32" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Financial statements prep</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.5 <span class="faint">(133 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="explore-4">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe33" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">SEO blog articles</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe34" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Website copywriting</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(88 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;899</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe35" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Product descriptions</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(7 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,299</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe36" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Ghostwriting for LinkedIn</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,999</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe37" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Technical documentation</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(100 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe38" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Email newsletter writing</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.6 <span class="faint">(69 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe39" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Script writing for videos</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(57 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe40" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Resume and cover letters</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.5 <span class="faint">(133 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="explore-5">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe41" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Custom chatbot for your site</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe42" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">AI image generation pack</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(88 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;899</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe43" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Automate tasks with AI</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(7 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,299</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe44" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Prompt engineering help</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,999</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe45" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">AI voice-over production</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(100 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe46" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Data extraction with AI</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.6 <span class="faint">(69 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe47" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Train a model on your data</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(57 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe48" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">AI-powered app prototype</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.5 <span class="faint">(133 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="explore-6">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe49" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Instagram growth strategy</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe50" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Google Ads campaign setup</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(88 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;899</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe51" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">SEO audit and fixes</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.0 <span class="faint">(7 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,299</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe52" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Facebook ads management</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(67 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;1,999</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe53" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Email marketing automation</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(100 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe54" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Social media management</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.6 <span class="faint">(69 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe55" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">YouTube channel growth</div><div class="cmeta-top"><span class="star">&#9733;</span> 5.0 <span class="faint">(57 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe56" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Brand launch campaign</div><div class="cmeta-top"><span class="star">&#9733;</span> 4.5 <span class="faint">(133 reviews)</span></div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Starting at<b>&#8377;699</b></div></div></div></div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section id="freelance" class="explore wv">
+   <div class="exhead">
+    <h2>Find the perfect jobs matching your skills</h2>
+    <div class="searchbar">
+     <input placeholder="Search" />
+     <button id="button49" class="search-btn">SEARCH</button>
+    </div>
+   </div>
+   <ul class="nav pills justify-content-center">
+    <li><button id="button42" class="pillbtn" data-bs-toggle="pill" data-bs-target="#freelance-0">Web Dev</button></li>
+    <li><button id="button43" class="pillbtn" data-bs-toggle="pill" data-bs-target="#freelance-1">Graphic Design</button></li>
+    <li><button id="button44" class="pillbtn active" data-bs-toggle="pill" data-bs-target="#freelance-2">Video Editing</button></li>
+    <li><button id="button45" class="pillbtn" data-bs-toggle="pill" data-bs-target="#freelance-3">Tax & CA</button></li>
+    <li><button id="button46" class="pillbtn" data-bs-toggle="pill" data-bs-target="#freelance-4">Content Writing</button></li>
+    <li><button id="button47" class="pillbtn" data-bs-toggle="pill" data-bs-target="#freelance-5">AI Services</button></li>
+    <li><button id="button48" class="pillbtn" data-bs-toggle="pill" data-bs-target="#freelance-6">Digital Marketing</button></li>
+   </ul>
+   <div class="container-fluid px-lg-5 py-5">
+    <div class="tab-content">
+     <div class="tab-pane fade" id="freelance-0">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe57" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Need a website for my startup</div><div class="cmeta-top faint">Remote &middot; 2 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe58" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Looking for an expert: website</div><div class="cmeta-top faint">Remote &middot; 3 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,798</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe59" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Urgent: website for a client</div><div class="cmeta-top faint">Remote &middot; 4 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;2,598</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe60" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Ongoing website work, monthly</div><div class="cmeta-top faint">Remote &middot; 5 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;3,998</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe61" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Small business needs a website</div><div class="cmeta-top faint">Remote &middot; 6 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe62" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Freelancer wanted: website</div><div class="cmeta-top faint">Remote &middot; 7 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe63" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">One-time website project</div><div class="cmeta-top faint">Remote &middot; 8 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe64" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0d1b4b,#1f93ef)">💻</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Help me with a website</div><div class="cmeta-top faint">Remote &middot; 9 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="freelance-1">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe65" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Need a design for my startup</div><div class="cmeta-top faint">Remote &middot; 2 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe66" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Looking for an expert: design</div><div class="cmeta-top faint">Remote &middot; 3 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,798</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe67" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Urgent: design for a client</div><div class="cmeta-top faint">Remote &middot; 4 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;2,598</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe68" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Ongoing design work, monthly</div><div class="cmeta-top faint">Remote &middot; 5 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;3,998</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe69" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Small business needs a design</div><div class="cmeta-top faint">Remote &middot; 6 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe70" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Freelancer wanted: design</div><div class="cmeta-top faint">Remote &middot; 7 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe71" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">One-time design project</div><div class="cmeta-top faint">Remote &middot; 8 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe72" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)">🎨</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Help me with a design</div><div class="cmeta-top faint">Remote &middot; 9 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade show active" id="freelance-2">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe73" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Need a video edit for my startup</div><div class="cmeta-top faint">Remote &middot; 2 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe74" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Looking for an expert: video edit</div><div class="cmeta-top faint">Remote &middot; 3 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,798</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe75" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Urgent: video edit for a client</div><div class="cmeta-top faint">Remote &middot; 4 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;2,598</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe76" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Ongoing video edit work, monthly</div><div class="cmeta-top faint">Remote &middot; 5 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;3,998</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe77" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Small business needs a video edit</div><div class="cmeta-top faint">Remote &middot; 6 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe78" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Freelancer wanted: video edit</div><div class="cmeta-top faint">Remote &middot; 7 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe79" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">One-time video edit project</div><div class="cmeta-top faint">Remote &middot; 8 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe80" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#232526,#e5405e)">🎬</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Help me with a video edit</div><div class="cmeta-top faint">Remote &middot; 9 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="freelance-3">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe81" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Need a tax filing for my startup</div><div class="cmeta-top faint">Remote &middot; 2 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe82" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Looking for an expert: tax filing</div><div class="cmeta-top faint">Remote &middot; 3 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,798</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe83" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Urgent: tax filing for a client</div><div class="cmeta-top faint">Remote &middot; 4 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;2,598</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe84" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Ongoing tax filing work, monthly</div><div class="cmeta-top faint">Remote &middot; 5 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;3,998</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe85" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Small business needs a tax filing</div><div class="cmeta-top faint">Remote &middot; 6 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe86" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Freelancer wanted: tax filing</div><div class="cmeta-top faint">Remote &middot; 7 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe87" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">One-time tax filing project</div><div class="cmeta-top faint">Remote &middot; 8 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe88" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#134e5e,#71b280)">🧾</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Help me with a tax filing</div><div class="cmeta-top faint">Remote &middot; 9 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="freelance-4">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe89" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Need a article for my startup</div><div class="cmeta-top faint">Remote &middot; 2 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe90" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Looking for an expert: article</div><div class="cmeta-top faint">Remote &middot; 3 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,798</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe91" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Urgent: article for a client</div><div class="cmeta-top faint">Remote &middot; 4 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;2,598</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe92" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Ongoing article work, monthly</div><div class="cmeta-top faint">Remote &middot; 5 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;3,998</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe93" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Small business needs a article</div><div class="cmeta-top faint">Remote &middot; 6 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe94" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Freelancer wanted: article</div><div class="cmeta-top faint">Remote &middot; 7 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe95" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">One-time article project</div><div class="cmeta-top faint">Remote &middot; 8 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe96" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#614385,#516395)">✍️</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Help me with a article</div><div class="cmeta-top faint">Remote &middot; 9 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="freelance-5">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe97" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Need a AI project for my startup</div><div class="cmeta-top faint">Remote &middot; 2 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe98" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Looking for an expert: AI project</div><div class="cmeta-top faint">Remote &middot; 3 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,798</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe99" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Urgent: AI project for a client</div><div class="cmeta-top faint">Remote &middot; 4 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;2,598</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe100" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Ongoing AI project work, monthly</div><div class="cmeta-top faint">Remote &middot; 5 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;3,998</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe101" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Small business needs a AI project</div><div class="cmeta-top faint">Remote &middot; 6 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe102" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Freelancer wanted: AI project</div><div class="cmeta-top faint">Remote &middot; 7 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe103" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">One-time AI project project</div><div class="cmeta-top faint">Remote &middot; 8 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe104" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#0f2027,#2c5364)">🤖</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Help me with a AI project</div><div class="cmeta-top faint">Remote &middot; 9 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+      </div>
+     </div>
+     <div class="tab-pane fade" id="freelance-6">
+      <div class="row g-4">
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe105" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Need a ad campaign for my startup</div><div class="cmeta-top faint">Remote &middot; 2 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe106" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Looking for an expert: ad campaign</div><div class="cmeta-top faint">Remote &middot; 3 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,798</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe107" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Urgent: ad campaign for a client</div><div class="cmeta-top faint">Remote &middot; 4 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;2,598</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe108" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Ongoing ad campaign work, monthly</div><div class="cmeta-top faint">Remote &middot; 5 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;3,998</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe109" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Small business needs a ad campaign</div><div class="cmeta-top faint">Remote &middot; 6 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe110" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Freelancer wanted: ad campaign</div><div class="cmeta-top faint">Remote &middot; 7 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe111" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">One-time ad campaign project</div><div class="cmeta-top faint">Remote &middot; 8 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+       <div class="col-12 col-sm-6 col-xl-3"><div id="boxe112" class="card-x" data-bs-toggle="modal" data-bs-target="#gig"><div class="art" style="background:linear-gradient(135deg,#f12711,#f5af19)">📈</div><div class="who"><i></i>Shoeb Khan</div><div class="ctitle">Help me with a ad campaign</div><div class="cmeta-top faint">Remote &middot; 9 days left</div><div class="cmeta"><label class="heart"><input type="checkbox"><span></span></label><div class="text-end">Budget<b>&#8377;1,398</b></div></div></div></div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section id="login" class="wavy2 wv py-5">
+   <div class="container py-4">
+    <div class="row g-4 align-items-start">
+     <div class="col-lg-6">
+      <div id="boxl1" class="authcard dark">
+       <div class="text-center display-4">&#128188;</div>
+       <h3 class="yellow text-center fw-bold">Welcome Back !</h3>
+       <p class="text-center">Sign in to continue to your account</p>
+       <input class="form-control field mb-3" placeholder="Email address" />
+       <input type="password" class="form-control field" placeholder="Password" />
+       <div class="text-end small faint mb-3 mt-1">Forgot password?</div>
+       <button id="button5" class="btn btn-yellow w-100 mb-3">Sign In</button>
+       <div class="orline"><span>OR CONTINUE WITH</span></div>
+       <button id="button6" class="btn social w-100 mb-2">G &nbsp;Continue with Google</button>
+       <button id="button7" class="btn social w-100 mb-3">&#63743; &nbsp;Continue with Apple</button>
+       <p class="text-center faint mb-0">
+        Don't have an account?
+        <a href="#boxl2" class="amber">Sign up</a>
+       </p>
+      </div>
+     </div>
+     <div class="col-lg-6">
+      <div id="boxl2" class="authcard yel">
+       <h3 class="text-center fw-bold">Create your account</h3>
+       <p class="text-center">Join our community and start your journey today.</p>
+       <div class="uploadrow">
+        <div class="avatar-ph">&#128100;</div>
+        <div>
+         <div class="fw-semibold mb-1">Profile Picture</div>
+         <button id="button8" class="btn pill-dark">Upload photo</button>
+        </div>
+       </div>
+       <label class="fw-semibold mt-3">Full name</label>
+       <input class="form-control field" />
+       <label class="fw-semibold mt-3">Phone number</label>
+       <input class="form-control field" placeholder="+91" />
+       <label class="fw-semibold mt-3">Email address</label>
+       <input class="form-control field" />
+       <label class="fw-semibold mt-3">Create password</label>
+       <input type="password" class="form-control field" />
+       <div class="tiny mb-3">Must be at least 6 characters long</div>
+       <button id="button9" class="btn btn-navy w-100">Create account</button>
+       <p class="text-center mt-3 mb-0">
+        Already have an account?
+        <a href="#boxl1" class="blue fw-bold">Log in</a>
+       </p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section id="contact" class="contactsec wv">
+   <div class="container pt-5 pb-5">
+    <div class="row justify-content-center pt-4">
+     <div class="col-lg-8">
+      <div id="boxc1" class="tile dark">
+       <h3 class="yellow">Get in touch</h3>
+       <input class="form-control field mb-3" placeholder="Your name" />
+       <input class="form-control field mb-3" placeholder="Email address" />
+       <textarea class="form-control field mb-3" rows="4" placeholder="How can we help?"></textarea>
+       <button id="button10" class="btn btn-yellow w-100">Send message</button>
+      </div>
+     </div>
+    </div>
+   </div>
+   <footer class="foot">
+    <div class="container">
+     <div class="row g-4">
+      <div class="col-md-3">
+       <div class="flogo">HUSTLER</div>
+       <p>Empowering India's next generation of digital freelancers, creative professionals, and high-growth startups.</p>
+      </div>
+      <div class="col-md-3 fcol">
+       <h6>Categories:</h6>
+       <ul>
+        <li><a href="#explore">Web Dev</a></li>
+        <li><a href="#explore">Graphic Design</a></li>
+        <li><a href="#explore">Video Editing</a></li>
+        <li><a href="#explore">Tax &amp; CA</a></li>
+       </ul>
+      </div>
+      <div class="col-md-3 fcol">
+       <h6>Support</h6>
+       <ul>
+        <li><a href="#contact">Help Center</a></li>
+        <li><a href="#contact">Trust &amp; Safety</a></li>
+        <li><a href="#contact">Payment Protection</a></li>
+       </ul>
+      </div>
+      <div class="col-md-3 fcol">
+       <h6>Payment Partners</h6>
+       <div class="paychips">
+        <span>UPI</span>
+        <span>Visa</span>
+        <span>RuPay</span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </footer>
+  </section>
+  <div class="modal fade" id="gig" tabindex="-1">
+   <div class="modal-dialog modal-fullscreen modal-dialog-scrollable">
+    <div class="modal-content wv">
+     <div class="gigtop">
+      <span class="logo">&#128188; HUSTLER</span>
+      <button id="button11" class="btn pill-dark" data-bs-dismiss="modal">&larr; Back to explore</button>
+     </div>
+     <div class="modal-body p-0">
+      <div class="container py-4">
+       <div class="row g-4">
+        <div class="col-lg-7">
+         <div id="boxg1" class="gigimg">&#128187;</div>
+         <h2 class="mt-4 text-white">Premium web page and app development</h2>
+         <div id="boxg2" class="aboutbox">
+          <h4 class="ul">About this gig</h4>
+          <p>Welcome to my specialized service for Indian tech startups. I understand the dynamic landscape of the Indian tech ecosystem and help you build a visual identity that resonates with both local and global audiences.</p>
+          <p class="fw-semibold mb-1">What's included in this service:</p>
+          <ul class="inc">
+           <li>3 Unique Design Concepts (Standard/Premium)</li>
+           <li>High-quality Vector files (AI, EPS, SVG)</li>
+           <li>Unlimited Revisions until you're 100% satisfied</li>
+           <li>Custom Brand Color Palette &amp; Typography details</li>
+           <li>Social Media Kit (Profile &amp; Banner variants)</li>
+          </ul>
+         </div>
+        </div>
+        <div class="col-lg-5">
+         <div id="boxg3" class="pkg">
+          <div class="nav pkgtabs">
+           <button id="button12" class="pkgtab" data-bs-toggle="tab" data-bs-target="#pk0">Basic</button>
+           <button id="button13" class="pkgtab active" data-bs-toggle="tab" data-bs-target="#pk1">Standard</button>
+           <button id="button14" class="pkgtab" data-bs-toggle="tab" data-bs-target="#pk2">Premium</button>
+          </div>
+          <div class="tab-content">
+           <div class="tab-pane fade p-4" id="pk0">
+            <div class="d-flex justify-content-between align-items-start">
+             <h4 class="text-white mb-0">Basic Brand Kit</h4>
+             <div class="price">&#8377;799</div>
+            </div>
+            <p class="faint mt-3">Great for a quick start. Includes 1 concept and standard files.</p>
+            <div class="fw-semibold mb-2">&#128339; 5 Days Delivery</div>
+            <div class="fw-semibold mb-3">&#128260; 1 Concept Rounds</div>
+            <ul class="ticks">
+             <li>Vector File</li>
+             <li>Logo Transparency</li>
+            </ul>
+            <button id="button15" class="btn btn-sky w-100 mb-2" data-bs-toggle="modal" data-bs-target="#checkout">Continue (&#8377;799)</button>
+            <button id="button16" class="btn social w-100" data-bs-toggle="modal" data-bs-target="#chat">Contact Seller</button>
+            <div class="text-center mt-3"><span class="badge-best">BEST SELLER CHOICE</span></div>
+           </div>
+           <div class="tab-pane fade show active p-4" id="pk1">
+            <div class="d-flex justify-content-between align-items-start">
+             <h4 class="text-white mb-0">Standard Brand Kit</h4>
+             <div class="price">&#8377;1,499</div>
+            </div>
+            <p class="faint mt-3">Perfect for early-stage startups. Includes 2 concepts, high-res files, and social media icons.</p>
+            <div class="fw-semibold mb-2">&#128339; 3 Days Delivery</div>
+            <div class="fw-semibold mb-3">&#128260; 2 Concept Rounds</div>
+            <ul class="ticks">
+             <li>Vector File</li>
+             <li>Logo Transparency</li>
+             <li>Social Media Kit</li>
+            </ul>
+            <button id="button17" class="btn btn-sky w-100 mb-2" data-bs-toggle="modal" data-bs-target="#checkout">Continue (&#8377;1,499)</button>
+            <button id="button18" class="btn social w-100" data-bs-toggle="modal" data-bs-target="#chat">Contact Seller</button>
+            <div class="text-center mt-3"><span class="badge-best">BEST SELLER CHOICE</span></div>
+           </div>
+           <div class="tab-pane fade p-4" id="pk2">
+            <div class="d-flex justify-content-between align-items-start">
+             <h4 class="text-white mb-0">Premium Brand Kit</h4>
+             <div class="price">&#8377;2,999</div>
+            </div>
+            <p class="faint mt-3">Full identity with unlimited revisions, stationery and brand guide.</p>
+            <div class="fw-semibold mb-2">&#128339; 2 Days Delivery</div>
+            <div class="fw-semibold mb-3">&#128260; 5 Concept Rounds</div>
+            <ul class="ticks">
+             <li>Vector File</li>
+             <li>Logo Transparency</li>
+             <li>Social Media Kit</li>
+             <li>Stationery Designs</li>
+            </ul>
+            <button id="button19" class="btn btn-sky w-100 mb-2" data-bs-toggle="modal" data-bs-target="#checkout">Continue (&#8377;2,999)</button>
+            <button id="button20" class="btn social w-100" data-bs-toggle="modal" data-bs-target="#chat">Contact Seller</button>
+            <div class="text-center mt-3"><span class="badge-best">BEST SELLER CHOICE</span></div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="row g-4 mt-2">
+        <div class="col-lg-5">
+         <div id="boxg4" class="tile dark">
+          <h3 class="yellow">About the seller</h3>
+          <div class="d-flex gap-3 align-items-center my-3">
+           <div class="avatar-lg">&#128105;</div>
+           <div>
+            <div class="fw-bold text-white fs-4">Shoeb Khan </div>
+            <div class="faint">Visual Identity Expert and UI Designer</div>
+            <div>
+             <span class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+             5.0
+             <span class="faint">(128 reviews)</span>
+            </div>
+           </div>
+          </div>
+          <div class="row g-3 mb-3 sellergrid">
+           <div class="col-6">
+            <span>FROM</span>
+            <b>Bengaluru, India</b>
+           </div>
+           <div class="col-6">
+            <span>MEMBER SINCE</span>
+            <b>June 2021</b>
+           </div>
+           <div class="col-6">
+            <span>AVG. RESPONSE TIME</span>
+            <b>1 hour</b>
+           </div>
+           <div class="col-6">
+            <span>LANGUAGES</span>
+            <b>English, Hindi</b>
+           </div>
+          </div>
+          <p class="faint">Hello! I'm Shoeb, a Nagpur-based designer passionate about helping startups find their unique voice. I specialize in clean, modern, and versatile branding that scales with your growth.</p>
+          <button id="button21" class="btn pill-yellow" data-bs-toggle="modal" data-bs-target="#chat">Contact Seller</button>
+         </div>
+        </div>
+        <div class="col-lg-7">
+         <h2 class="yellow">Reviews</h2>
+         <div id="boxg5" class="ratebox">
+          <div class="bigscore">
+           <div>5.0</div>
+           <div class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+           <small>128 reviews</small>
+          </div>
+          <div class="bars flex-grow-1">
+           <div>
+            <span>5&#9733;</span>
+            <i><b style="width: 100%"></b></i>
+            <span>128</span>
+           </div>
+           <div>
+            <span>4&#9733;</span>
+            <i></i>
+            <span>0</span>
+           </div>
+           <div>
+            <span>3&#9733;</span>
+            <i></i>
+            <span>0</span>
+           </div>
+           <div>
+            <span>2&#9733;</span>
+            <i></i>
+            <span>0</span>
+           </div>
+           <div>
+            <span>1&#9733;</span>
+            <i></i>
+            <span>0</span>
+           </div>
+          </div>
+         </div>
+         <div class="review">
+          <div class="rav">&#128104;</div>
+          <div>
+           <b>Anushka Bhagat</b>
+           <small class="faint">2 weeks ago</small>
+           <div class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+           <div>Shoeb delivered an exceptional logo for our SaaS startup. She understood our requirements perfectly and the revisions were handled very professionally. Highly recommended!</div>
+          </div>
+         </div>
+         <div class="review">
+          <div class="rav">&#128105;</div>
+          <div>
+           <b>Chinmay Tapas</b>
+           <small class="faint">1 month ago</small>
+           <div class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+           <div>Fantastic experience. The brand guide she provided with the logo was very helpful for our internal development team. Very fast delivery too.</div>
+          </div>
+         </div>
+         <h3 class="yellow mt-4">Frequently Asked Questions</h3>
+         <div class="accordion faq" id="boxg6">
+          <div class="accordion-item">
+           <h2 class="accordion-header"><button id="button22" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#f1">What files will I receive?</button></h2>
+           <div id="f1" class="accordion-collapse collapse show"><div class="accordion-body">You will receive high-resolution PNG and JPEG files, along with source files in AI, EPS, and SVG formats. We also provide a PDF version for easy sharing and printing.</div></div>
+          </div>
+          <div class="accordion-item">
+           <h2 class="accordion-header"><button id="button23" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f2">Do you offer unlimited revisions?</button></h2>
+           <div id="f2" class="accordion-collapse collapse"><div class="accordion-body">Yes, on the Premium package. Basic and Standard include a fixed number of concept rounds.</div></div>
+          </div>
+          <div class="accordion-item">
+           <h2 class="accordion-header"><button id="button24" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f3">Can you design matching business cards?</button></h2>
+           <div id="f3" class="accordion-collapse collapse"><div class="accordion-body">Absolutely. Stationery designs are included in the Premium package or available as an add-on.</div></div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div class="modal fade" id="checkout" tabindex="-1">
+   <div class="modal-dialog modal-fullscreen modal-dialog-scrollable">
+    <div class="modal-content wv">
+     <div class="gigtop">
+      <span class="logo">&#128188; HUSTLER</span>
+      <button id="button25" class="btn pill-dark" data-bs-toggle="modal" data-bs-target="#gig">&larr; Back to gig</button>
+     </div>
+     <div class="modal-body p-0">
+      <div class="container py-5">
+       <div class="row g-4 justify-content-center">
+        <div class="col-lg-6">
+         <div id="boxc2" class="tile dark">
+          <h2 class="yellow">Checkout</h2>
+          <input class="form-control field mb-3" placeholder="Full name" />
+          <input class="form-control field mb-3" placeholder="Email address" />
+          <input class="form-control field mb-3" placeholder="Project brief" />
+          <div class="d-flex gap-2 mb-3">
+           <button id="button26" class="btn social flex-fill">UPI</button>
+           <button id="button27" class="btn social flex-fill">Card</button>
+           <button id="button28" class="btn social flex-fill">Net Banking</button>
+          </div>
+          <input class="form-control field mb-3" placeholder="UPI ID / card number" />
+          <button id="button29" class="btn btn-yellow w-100" data-bs-toggle="modal" data-bs-target="#done">Place order</button>
+         </div>
+        </div>
+        <div class="col-lg-4">
+         <div id="boxc3" class="tile light">
+          <h4>Order summary</h4>
+          <div class="d-flex justify-content-between">
+           <span>Standard Brand Kit</span>
+           <b>&#8377;1,499</b>
+          </div>
+          <div class="d-flex justify-content-between muted">
+           <span>Service fee</span>
+           <span>&#8377;49</span>
+          </div>
+          <hr />
+          <div class="d-flex justify-content-between fs-4">
+           <b>Total</b>
+           <b>&#8377;1,548</b>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div class="modal fade" id="done" tabindex="-1">
+   <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content wv">
+     <div class="modal-body p-5 text-center">
+      <div id="boxc4" class="tile dark">
+       <div class="display-3">&#127881;</div>
+       <h2 class="yellow">Order placed</h2>
+       <p>The seller has been notified and will message you shortly.</p>
+       <button id="button30" class="btn btn-yellow" data-bs-toggle="modal" data-bs-target="#chat">Message seller</button>
+       <button id="button31" class="btn social" data-bs-dismiss="modal">Close</button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div class="modal fade" id="chat" tabindex="-1">
+   <div class="modal-dialog modal-fullscreen modal-dialog-scrollable">
+    <div class="modal-content wv">
+     <div class="chathead">
+      <span>Shoeb Khan</span>
+      <button id="button32" class="btn pill-dark" data-bs-dismiss="modal">Close</button>
+     </div>
+     <div class="modal-body chatbody">
+      <div class="bubble them">Hi! Thanks for reaching out. How can I help?</div>
+      <div class="bubble me">Hi Shoeb, can you deliver the Standard kit in 3 days?</div>
+      <div class="bubble them">Yes, absolutely. Send me your brief and I will start today.</div>
+      <div class="bubble me">Great, placing the order now.</div>
+     </div>
+     <div class="chatinput">
+      <span>&#128513;</span>
+      <input placeholder="Type a message" />
+      <button id="button33" class="sendbtn">&#10148;</button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+ </body>
+</html>
